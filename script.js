@@ -141,9 +141,9 @@ document.addEventListener('DOMContentLoaded', () => {
             navList.style.top = '100%';
             navList.style.left = '0';
             navList.style.width = '100%';
-            navList.style.background = 'white';
+            navList.style.background = 'var(--clr-white)';
             navList.style.padding = '20px';
-            navList.style.boxShadow = '0 10px 10px rgba(0,0,0,0.1)';
+            navList.style.boxShadow = 'var(--shadow)';
         }
     });
 

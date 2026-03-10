@@ -4,19 +4,23 @@
 */
 
 :root {
-    /* Colors */
-    --clr-primary: #B76E2E;
-    /* Terre de Latérite */
-    --clr-secondary: #2E7D32;
-    /* Vert Savane */
-    --clr-accent: #F9A826;
-    /* Orange Doré */
-    --clr-bg-light: #FEF7E9;
-    /* Beige Sable */
-    --clr-bg-dark: #5D3A1A;
-    /* Brun Terreux */
-    --clr-text: #333333;
-    /* Gris Anthracite */
+    /* New Premium Palette */
+    --clr-primary: #1B4332;
+    /* Deep Forest Green - Trust and Nature */
+    --clr-secondary: #2D6A4F;
+    /* Verdant Sage - Growth */
+    --clr-accent: #FFB703;
+    /* Solar Gold - Warmth and Hospitality */
+    --clr-danger: #D00000;
+    /* Rich Crimson - Passion and Flag Icon */
+    --clr-bg-light: #FBF9F1;
+    /* Ivory Clean - Professional Background */
+    --clr-bg-dark: #12372A;
+    /* Midnight Forest - Solid Foundation */
+    --clr-text: #1A1A1A;
+    /* Charcoal - High Legibility */
+    --clr-text-muted: #666666;
+    /* Subdued Text */
     --clr-white: #FFFFFF;
 
     /* Typography */
@@ -29,11 +33,11 @@
 
     /* Borders & Shadow */
     --radius: 16px;
-    --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-    --shadow-hover: 0 15px 45px rgba(0, 0, 0, 0.15);
+    --shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 20px 60px rgba(0, 0, 0, 0.12);
 
     /* Transitions */
-    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 /* Base Reset */
@@ -112,9 +116,9 @@ section {
 }
 
 .btn-primary:hover {
-    background-color: var(--clr-bg-dark);
+    background-color: var(--clr-secondary);
     transform: translateY(-3px);
-    box-shadow: 0 5px 15px rgba(183, 110, 46, 0.4);
+    box-shadow: 0 10px 25px rgba(27, 67, 50, 0.3);
 }
 
 .btn-secondary {
@@ -123,12 +127,12 @@ section {
 }
 
 .btn-secondary:hover {
-    background-color: #e59400;
+    background-color: #E29C00;
     transform: translateY(-3px);
 }
 
 .badge {
-    background: rgba(183, 110, 46, 0.15);
+    background: rgba(27, 67, 50, 0.1);
     color: var(--clr-primary);
     padding: 6px 16px;
     border-radius: 20px;
@@ -317,14 +321,14 @@ header.header-solid .mobile-menu-btn {
     bottom: -10px;
     left: 50%;
     transform: translateX(-50%);
-    width: 60px;
+    width: 80px;
     height: 4px;
-    background: linear-gradient(to right, #2E7D32 33%, #F9A826 33%, #F9A826 66%, #D32F2F 66%);
+    background: linear-gradient(to right, #2D6A4F 33%, #FFB703 33%, #FFB703 66%, #D00000 66%);
     border-radius: 2px;
 }
 
 .section-title p {
-    color: #666;
+    color: var(--clr-text-muted);
     font-size: 1.1rem;
 }
 
@@ -350,15 +354,16 @@ header.header-solid .mobile-menu-btn {
     left: 20px;
     background: var(--clr-accent);
     /* Golden Yellow from variables */
-    color: var(--clr-bg-dark);
+    color: var(--clr-white);
     padding: 5px 15px;
     border-radius: 50px;
     font-size: 0.8rem;
     font-weight: 700;
     z-index: 10;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
     text-transform: uppercase;
     letter-spacing: 1px;
+    background: var(--clr-accent);
 }
 
 .like-btn {
@@ -382,14 +387,14 @@ header.header-solid .mobile-menu-btn {
 
 .like-btn:hover {
     background: white;
-    color: #e74c3c;
+    color: var(--clr-danger);
     transform: scale(1.1);
 }
 
 .like-btn.active {
-    background: #e74c3c;
+    background: var(--clr-danger);
     color: white;
-    border-color: #e74c3c;
+    border-color: var(--clr-danger);
 }
 
 .dest-card:hover {
@@ -452,7 +457,7 @@ header.header-solid .mobile-menu-btn {
 
 /* Weather Section - Warm Latérite Theme */
 .weather {
-    background: linear-gradient(135deg, var(--clr-primary) 0%, var(--clr-bg-dark) 100%);
+    background: linear-gradient(135deg, var(--clr-bg-dark) 0%, var(--clr-primary) 100%);
     color: var(--clr-white);
     position: relative;
     overflow: hidden;
