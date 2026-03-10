@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Découvrez la richesse culturelle du Burkina Faso : FESPACO, SIAO, SNC, FESTIMA et plus encore.">
+    <title>Culture & Traditions - Burkina Découverte</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .culture-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            padding: 50px 0;
+        }
+
+        .culture-card {
+            background: white;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .culture-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .culture-img {
+            height: 250px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .culture-body {
+            padding: 30px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .culture-body h3 {
+            color: var(--clr-primary);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .culture-body p {
+            margin-bottom: 20px;
+            color: #555;
+            font-size: 0.95rem;
+        }
+
+        .culture-footer {
+            margin-top: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header id="header" class="header-solid scrolled"> <!-- header-solid to keep links visible at top -->
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="images/burkina-faso.png" alt="Carte du Burkina Faso"> Burkina Découverte
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="index.html#destinations">Destinations</a></li>
+                    <li><a href="culture.html" class="active">Culture</a></li>
+                    <li><a href="index.html#weather">Infos</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Navigation space and direct to content -->
+    <div style="height: 100px;"></div>
+
+    <!-- Culture Content -->
+    <section>
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Les Grands Événements</h2>
+                <p>Découvrez les festivals et manifestations qui font vibrer le pays des Hommes Intègres.</p>
+            </div>
+
+            <div class="culture-grid">
+                <!-- FESPACO 2025 -->
+                <div class="culture-card reveal">
+                    <img src="images/fespaco_2025.png" alt="FESPACO 2025" class="culture-img">
+                    <div class="culture-body">
+                        <h3>FESPACO 2025</h3>
+                        <p>Le Festival Panafricain du Cinéma et de la Télévision d'Ouagadougou est le plus grand
+                            rendez-vous du 7ème art sur le continent. En 2025, Ouaga devient la capitale mondiale du
+                            cinéma africain.</p>
+                        <div class="culture-footer">
+                            <a href="#" class="btn btn-primary">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIAO -->
+                <div class="culture-card reveal">
+                    <img src="images/siao.png" alt="SIAO" class="culture-img">
+                    <div class="culture-body">
+                        <h3>SIAO</h3>
+                        <p>Le Salon International de l'Artisanat de Ouagadougou célèbre le génie créateur des artisans
+                            africains. Une vitrine exceptionnelle pour la poterie, le textile, le cuir et la sculpture.
+                        </p>
+                        <div class="culture-footer">
+                            <a href="#" class="btn btn-primary">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SNC -->
+                <div class="culture-card reveal">
+                    <img src="images/snc.jpg" alt="SNC Bobo" class="culture-img">
+                    <div class="culture-body">
+                        <h3>Semaine Nationale de la Culture (SNC)</h3>
+                        <p>Se déroulant à Bobo-Dioulasso, la SNC est le creuset de la diversité culturelle burkinabè.
+                            Danse traditionnelle, musique, art culinaire et littérature y sont à l'honneur.</p>
+                        <div class="culture-footer">
+                            <a href="#" class="btn btn-primary">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FESTIMA & Masques -->
+                <div class="culture-card reveal">
+                    <img src="images/masque.png" alt="FESTIMA" class="culture-img">
+                    <div class="culture-body">
+                        <h3>FESTIMA</h3>
+                        <p>Le Festival International des Masques et des Arts de Dédougou met en lumière l'importance
+                            spirituelle et sociale du masque dans nos sociétés traditionnelles.</p>
+                        <div class="culture-footer">
+                            <a href="#" class="btn btn-primary">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NAK Koudougou -->
+                <div class="culture-card reveal">
+                    <img src="images/nac.png" alt="NAK Koudougou" class="culture-img">
+                    <div class="culture-body">
+                        <h3>Les Nuits Atypiques de Koudougou (NAK)</h3>
+                        <p>Un festival unique mêlant musique, théâtre et débats d'idées, favorisant le dialogue entre
+                            les cultures dans une ambiance conviviale et engagée.</p>
+                        <div class="culture-footer">
+                            <a href="#" class="btn btn-primary">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sorties de Masques -->
+                <div class="culture-card reveal">
+                    <img src="images/festival_masque.png" alt="Sortie des Masques" class="culture-img">
+                    <div class="culture-body">
+                        <h3>Sorties de Masques Traditionnelles</h3>
+                        <p>Assistez aux cérémonies sacrées où les masques sortent pour bénir la terre et protéger le
+                            village. Un spectacle mystique chargé d'histoire et de symbolique.</p>
+                        <div class="culture-footer">
+                            <a href="#" class="btn btn-primary">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="margin-bottom: 20px;">
+                        <img src="images/burkina-faso.png" alt="Carte du Burkina Faso"
+                            style="width: 40px; height: auto; filter: brightness(0) invert(1);"> Burkina Découverte
+                    </a>
+                    <p>Votre partenaire de confiance pour explorer les trésors cachés du Burkina Faso. Authentique,
+                        responsable et passionné.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Liens Rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="index.html#destinations">Destinations</a></li>
+                        <li><a href="culture.html">Culture</a></li>
+                        <li><a href="index.html#weather">Informations</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Burkina Découverte - Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>

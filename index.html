@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Découvrez le Burkina Faso, le pays des hommes intègres. Explorez ses paysages uniques, sa culture riche et ses traditions authentiques.">
+    <title>Burkina Découverte - Tourisme au Burkina Faso</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Scroll to Top -->
+    <div id="scroll-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Navigation -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="#home" class="logo">
+                    <img src="images/burkina-faso.png" alt="Carte du Burkina Faso" style="width: 40px; height: auto;">
+                    Burkina Découverte
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Accueil</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#culture">Culture</a></li>
+                    <li><a href="#weather">Infos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content reveal">
+            <h1>Osez l'aventure burkinabè</h1>
+            <p>Entre traditions, nature et authenticité, vivez une expérience inoubliable au cœur de l'Afrique de
+                l'Ouest.</p>
+
+            <div class="search-box">
+                <i class="fas fa-map-marker-alt"></i>
+                <input type="text" id="search-input" placeholder="Où voulez-vous aller ?">
+                <button type="submit" id="search-btn" class="btn btn-secondary">Rechercher</button>
+            </div>
+
+            <div class="hero-btns">
+                <a href="#destinations" class="btn btn-primary">Découvrir</a>
+                <a href="#experiences" class="btn btn-secondary">Nos circuits</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <h2>Explorez nos destinations</h2>
+                <p>Des merveilles naturelles aux cités historiques, laissez-vous guider.</p>
+            </div>
+
+            <div class="destinations-grid">
+                <!-- Ouagadougou -->
+                <div class="dest-card reveal">
+                    <span class="category-tag">Culture</span>
+                    <button class="like-btn" title="J'aime"><i class="fas fa-heart"></i></button>
+                    <img src="images/wagadugu.png" alt="Ouagadougou - Capitale">
+                    <div class="dest-content">
+                        <h3>Ouagadougou</h3>
+                        <p>Le centre névralgique du pays, carrefour du cinéma et de l'artisanat africain.</p>
+                    </div>
+                </div>
+
+                <!-- Bobo-Dioulasso -->
+                <div class="dest-card reveal">
+                    <span class="category-tag">Culture</span>
+                    <button class="like-btn" title="J'aime"><i class="fas fa-heart"></i></button>
+                    <img src="images/burkina-faso-bobo-dioulasso.webp" alt="Bobo-Dioulasso - Mosquée">
+                    <div class="dest-content">
+                        <h3>Bobo-Dioulasso</h3>
+                        <p>La ville de Sya, célèbre pour sa grande mosquée et sa vie culturelle vibrante.</p>
+                    </div>
+                </div>
+
+                <!-- Banfora -->
+                <div class="dest-card reveal">
+                    <span class="category-tag">Nature</span>
+                    <button class="like-btn" title="J'aime"><i class="fas fa-heart"></i></button>
+                    <img src="images/Cascades-de-Banfora.png" alt="Cascades de Banfora">
+                    <div class="dest-content">
+                        <h3>Cascades de Banfora</h3>
+                        <p>Un écrin de verdure et de fraîcheur unique dans la région des Cascades.</p>
+                    </div>
+                </div>
+
+                <!-- Sindou -->
+                <div class="dest-card reveal">
+                    <span class="category-tag">Nature</span>
+                    <button class="like-btn" title="J'aime"><i class="fas fa-heart"></i></button>
+                    <img src="images/visiter-le-Burkina-Faso-pics-de-Sindou.jpg" alt="Pics de Sindou">
+                    <div class="dest-content">
+                        <h3>Pics de Sindou</h3>
+                        <p>Des formations rocheuses spectaculaires, véritables sculptures naturelles du sud-ouest.</p>
+                    </div>
+                </div>
+
+                <!-- Sabou -->
+                <div class="dest-card reveal">
+                    <span class="category-tag">Culture & Nature</span>
+                    <button class="like-btn" title="J'aime"><i class="fas fa-heart"></i></button>
+                    <img src="images/caiman .png" alt="Caïmans sacrés de Sabou">
+                    <div class="dest-content">
+                        <h3>Sabou</h3>
+                        <p>Admirez les célèbres caïmans sacrés, témoins d'une cohabitation millénaire.</p>
+                    </div>
+                </div>
+
+                <!-- SIAO / Artisanat -->
+                <div class="dest-card reveal">
+                    <span class="category-tag">Culture</span>
+                    <button class="like-btn" title="J'aime"><i class="fas fa-heart"></i></button>
+                    <img src="images/siao.png" alt="SIAO - Artisanat">
+                    <div class="dest-content">
+                        <h3>Le SIAO</h3>
+                        <p>Le plus grand salon international de l'artisanat en Afrique.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Culture Section -->
+    <section id="culture">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <h2>Culture et Traditions</h2>
+                <p>Vibrez au rythme des grands événements culturels du Burkina Faso.</p>
+            </div>
+
+            <div class="culture-grid"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <!-- FESPACO 2025 -->
+                <div class="culture-card reveal"
+                    style="background: white; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); position: relative;">
+                    <button class="like-btn" title="J'aime"><i class="fas fa-heart"></i></button>
+                    <img src="images/fespaco_2025.png" alt="FESPACO 2025"
+                        style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <h3 style="color: var(--clr-primary); margin-bottom: 10px;">FESPACO 2025</h3>
+                        <p style="font-size: 0.9rem; color: #666; margin-bottom: 15px;">Le plus grand festival de cinéma
+                            panafricain. Ouaga devient la capitale mondiale du 7ème art.</p>
+                        <a href="#" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.8rem;">En savoir
+                            plus</a>
+                    </div>
+                </div>
+
+                <!-- SIAO -->
+                <div class="culture-card reveal"
+                    style="background: white; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); position: relative;">
+                    <button class="like-btn" title="J'aime"><i class="fas fa-heart"></i></button>
+                    <img src="images/siao.png" alt="SIAO" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <h3 style="color: var(--clr-primary); margin-bottom: 10px;">Le SIAO</h3>
+                        <p style="font-size: 0.9rem; color: #666; margin-bottom: 15px;">Le Salon International de
+                            l'Artisanat de Ouagadougou met à l'honneur le génie créateur africain.</p>
+                        <a href="#" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.8rem;">En savoir
+                            plus</a>
+                    </div>
+                </div>
+
+                <!-- SNC -->
+                <div class="culture-card reveal"
+                    style="background: white; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); position: relative;">
+                    <button class="like-btn" title="J'aime"><i class="fas fa-heart"></i></button>
+                    <img src="images/snc.jpg" alt="SNC Bobo" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <h3 style="color: var(--clr-primary); margin-bottom: 10px;">SNC Bobo</h3>
+                        <p style="font-size: 0.9rem; color: #666; margin-bottom: 15px;">La Semaine Nationale de la
+                            Culture à Bobo-Dioulasso, creuset de la diversité et des talents.</p>
+                        <a href="#" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.8rem;">En savoir
+                            plus</a>
+                    </div>
+                </div>
+
+                <!-- FESTIMA & Masques -->
+                <div class="culture-card reveal"
+                    style="background: white; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); position: relative;">
+                    <button class="like-btn" title="J'aime"><i class="fas fa-heart"></i></button>
+                    <img src="images/masque.png" alt="FESTIMA" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <h3 style="color: var(--clr-primary); margin-bottom: 10px;">FESTIMA</h3>
+                        <p style="font-size: 0.9rem; color: #666; margin-bottom: 15px;">Le Festival International des
+                            Masques et des Arts célèbre le sacré et le traditionnel.</p>
+                        <a href="#" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.8rem;">En savoir
+                            plus</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weather Section -->
+    <section id="weather" class="weather">
+        <div class="container">
+            <div class="weather-container">
+                <div class="weather-info reveal">
+                    <h2>Quand partir au Burkina ?</h2>
+                    <p>La meilleure période pour visiter le Burkina Faso se situe entre <strong>Novembre et
+                            Février</strong> (saison sèche et fraîche).</p>
+                    <p>Les températures sont agréables et idéales pour les excursions dans la nature et les safaris.</p>
+                    <div class="badge" style="background: rgba(255,255,255,0.2); color: white; margin-top: 20px;">
+                        Conseil : Évitez la saison des pluies (juin à septembre).
+                    </div>
+                </div>
+
+                <div class="weather-table reveal">
+                    <h3>Températures Moyennes</h3>
+                    <table>
+                        <tr>
+                            <td>Nov - Fév</td>
+                            <td>20°C - 30°C (Idéal)</td>
+                        </tr>
+                        <tr>
+                            <td>Mars - Mai</td>
+                            <td>30°C - 40°C (Chaud)</td>
+                        </tr>
+                        <tr>
+                            <td>Juin - Oct</td>
+                            <td>25°C - 35°C (Pluies)</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <h2>Ils ont voyagé avec nous</h2>
+                <p>Découvrez les retours de nos explorateurs passionnés.</p>
+            </div>
+
+            <div class="testimonials-slider reveal">
+                <div class="testimonial-track">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-item">
+                        <img src="https://i.pravatar.cc/150?u=1" alt="Voyageur" class="avatar">
+                        <h4>Jean-Pierre Martin</h4>
+                        <p>France</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Une expérience humaine incroyable à Bobo-Dioulasso. La culture est d'une richesse rare et
+                            l'accueil des Burkinabè est incomparable."</p>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-item">
+                        <img src="https://i.pravatar.cc/150?u=2" alt="Voyageuse" class="avatar">
+                        <h4>Elena Rodriguez</h4>
+                        <p>Espagne</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>"Les Cascades de Banfora et les Pics de Sindou sont tout simplement magiques au coucher du
+                            soleil. Un voyage mémorable !"</p>
+                    </div>
+                </div>
+                <!-- Manual Controls (Hidden for now, JS will handle dots) -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="padding: 100px 0; background: var(--clr-bg-light);">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <h2>Contactez-nous</h2>
+                <p>Préparez votre voyage au Burkina Faso avec l'aide de nos experts locaux.</p>
+            </div>
+
+            <div class="reveal"
+                style="max-width: 800px; margin: 0 auto; background: white; padding: 40px; border-radius: var(--radius); box-shadow: var(--shadow);">
+                <form id="contact-form" style="display: grid; gap: 20px;">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div>
+                            <label style="display: block; margin-bottom: 8px; font-weight: 600;">Nom complet</label>
+                            <input type="text" placeholder="Entrez votre nom" required
+                                style="width: 100%; padding: 12px 15px; border-radius: 8px; border: 1px solid #ddd; outline: none;">
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 8px; font-weight: 600;">Email</label>
+                            <input type="email" placeholder="votre@email.com" required
+                                style="width: 100%; padding: 12px 15px; border-radius: 8px; border: 1px solid #ddd; outline: none;">
+                        </div>
+                    </div>
+                    <div>
+                        <label style="display: block; margin-bottom: 8px; font-weight: 600;">Sujet</label>
+                        <input type="text" placeholder="Le sujet de votre message" required
+                            style="width: 100%; padding: 12px 15px; border-radius: 8px; border: 1px solid #ddd; outline: none;">
+                    </div>
+                    <div>
+                        <label style="display: block; margin-bottom: 8px; font-weight: 600;">Message</label>
+                        <textarea placeholder="Votre message..." rows="5" required
+                            style="width: 100%; padding: 12px 15px; border-radius: 8px; border: 1px solid #ddd; outline: none; resize: vertical;"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary"
+                        style="width: 100%; padding: 15px; font-size: 1.1rem;">Envoyer</button>
+                </form>
+            </div>
+
+            <!-- Contact info removed from here as per user request -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo" style="margin-bottom: 20px;">
+                        <img src="images/burkina-faso.png" alt="Carte du Burkina Faso"
+                            style="width: 40px; height: auto; filter: brightness(0) invert(1);"> Burkina Découverte
+                    </a>
+                    <p>Votre partenaire de confiance pour explorer les trésors cachés du Burkina Faso. Authentique,
+                        responsable et passionné.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Liens Rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#culture">Culture</a></li>
+                        <li><a href="#weather">Informations</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Destinations</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Ouagadougou</a></li>
+                        <li><a href="#">Bobo-Dioulasso</a></li>
+                        <li><a href="#">Banfora</a></li>
+                        <li><a href="#">Sindou</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> contact@burkinadecouverte.bf</li>
+                        <li><i class="fas fa-phone"></i> +226 25 30 00 00</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Ouagadougou, BF</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Burkina Découverte - Tous droits réservés. Pays des Hommes Intègres.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
